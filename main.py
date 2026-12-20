@@ -1,1 +1,2 @@
-import glob,re;f,=glob.glob('/input/*');open(f.replace('in','out'),'w').write(f"{sum(map(int,re.findall(rb'took=(\d{1,30})ms',open(f,'rb').read())))}")
+import os,re
+f,=os.listdir(p:='/input/');open(f'/output/{f[:-2]}out','w').write(str(sum(map(int,re.findall('took=([0-9]{1,30})ms',open(p+f).read())))))
